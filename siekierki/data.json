@@ -555,6 +555,12 @@
             }
         ],
         "env_permit_date": "17.02.2026",
+        "construction_permit": [
+            {
+                "text": "Wszczęcie",
+                "url": "https://bip.warszawa.pl/web/biuro-architektury-i-planowania-przestrzennego/-/mokotow-zawiadomienie-o-wszczeciu-postepowania-w-sprawie-zrid-dot-rozbudowy-ul-bartyckiej-"
+            }
+        ],
         "project_url": "https://szrm.pl/inwestycjebrdrogowe/przygotowywane/rozbudowa-ul-bartyckiej-na-odc-ul-czerniakowska-ul-gosciniec-1271/#tab-3"
     },
     {
