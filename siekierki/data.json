@@ -123,6 +123,7 @@
                 "url": "https://bip.warszawa.pl/web/mokotow/-/mokotow-zawiadomienie-o-zakonczonym-zbieraniu-dowodow-i-materialow-w-postepowaniu-administracyjnym-w-sprawie-wydania-decyzji-o-zezwoleniu-na-realizacje-inwestycji-drogowej-p-n-budowa-drog-gminnych-publicznych-oznaczonych-jako-12kdw-klasy-d-51kd-d-klasy-d-"
             }
         ],
+        "construction_permit_date": "18.08.2026",
         "investor": "Dom Development",
         "project_url": "https://drive.google.com/file/d/1tgdAMb7nxQ3dWwnCcO68EWlNkmIVo7rM/view",
         "zud_url": "https://mapa.um.warszawa.pl/mapaApp1/mapa?service=geodezja&L=PL&X=7506176.977594721&Y=5784791.092417153&S=14&O=0&T=7f6758011fe004016dba49249246cdb6ffxCF"
@@ -480,12 +481,14 @@
                 "url": "https://bip.warszawa.pl/web/mokotow/-/mokotow-zawiadomienie-o-wydaniu-decyzji-zezwalajacej-na-realizacje-inwestycji-drogowej-polegajacej-na-budowie-drogi-gminnej-oznaczonej-w-miejscowym-planie-zagospodarowania-przestrzennego-rejonu-augustowki-czesc-i-w-rejonie-ulicy-antoniewskiej-jako-63kd-d-"
             }
         ],
+        "construction_permit_date": "18.06.2026",
         "project_url": "https://drive.google.com/file/d/1la5f-A_b410Jtpmz2k8o22GedaSo_fHu/view"
     },
     {
         "id": 27,
         "description": "APW Czerniakowska-TS",
         "investor": "UM Warszawa",
+        
         "construction_start_date": "06.2017",
         "construction_end_date": "02.2019",
         "project_url": "https://um.warszawa.pl/documents/61166/62887705/al.+Polski+Walcz%C4%85cej+%28Czerniakowska%29+-+SOR+zatw.zip/888f1a99-baa1-3bd6-ce3c-2fd182b6f374?t=1665490518276"
@@ -510,6 +513,10 @@
             "url": "https://bip.um.warszawa.pl/web/mokotow/-/uchwala-nr-1652/2025-z-2025-07-30"
         },
         "construction_permit":[
+            {
+                "text": "Zebranie dowodów",
+                "url": "https://bip.warszawa.pl/web/mokotow/-/mokotow-zawiadomienie-o-zebraniu-materialow-w-sprawie-wydania-decyzji-o-zezwoleniu-na-realizacje-inwestycji-drogowej-polegajacej-na-budowie-drogi-gminnej-ul-ku-wisle-wraz-z-przebudowa-istniejacej-drogi-oraz-budowa-sieci-uzbrojenia-terenu-w-dzielnicy-mokot?redirect=%2Fweb%2Fmokotow%2Fogloszenia-architektura"
+            },
             {
                 "text": "Wszczęcie postępowania",
                 "url": "https://bip.warszawa.pl/web/mokotow/-/mokotow-zawiadomienie-o-wszczeciu-postepowania-w-sprawie-wydania-decyzji-o-zezwoleniu-na-realizacje-inwestycji-drogowej-polegajacej-na-budowie-drogi-gminnej-ul-ku-wisle-wraz-z-przebudowa-istniejacej-drogi-oraz-budowa-sieci-uzbrojenia-terenu"
