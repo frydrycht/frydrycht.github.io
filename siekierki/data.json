@@ -734,10 +734,11 @@
         "investor": "Robyg",
         "construction_permit":[
             {
-                "text": "Wniosek o PnB",
+                "text": "Dezycja PnB 231/AM/MOK/PB/2026",
                 "url": "https://wyszukiwarka.gunb.gov.pl//wniosek/aa996a35-0517-4e73-a1e9-e55847fb3186/"
             }
-        ]
+        ],
+        "construction_permit_date": "27.11.2027"
     },
     {
         "id": 44,
