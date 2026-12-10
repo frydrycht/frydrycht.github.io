@@ -185,5 +185,12 @@
         "application_date": "21.12.2022",
         "decision_id": "174/OŚ/2024",
         "decision_date": "18.04.2024"
+    },
+    {
+        "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+        "project_id": "OŚ-IV-UII.6220.81.2026.IOS",
+        "project_subject": " Rozbudowa skrzyżowań dróg powiatowych ul. Antoniewskiej z drogami gminnymi 48 KD-D, 44 KD-D wraz z budową dróg gminnych 48 KD-D, 49 KD-D, 50 KD-D, 3 KD-D/ZP oraz fragmentów 44 KD-D, 14 KD-L, 15 KD-L, 31 KD-L i 53 KD-D wraz z infrastrukturą techniczną, obręb 1-07-17, 1-07-18, 1-05-05, 1-05-07, 1-05-06 w Dzielnicy Mokotów m.st. Warszawy",
+        "applicant": "Osoba Fizyczna (Dom Development)",
+        "application_date": "12.11.2026"
     }
 ]
