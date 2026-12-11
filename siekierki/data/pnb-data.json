@@ -3218,5 +3218,35 @@
     "decision_date": "",
     "link": "/wniosek/4626fcc5-0313-40d3-8177-005194430bb8/",
     "ignored": false
+  },
+  {
+    "id": "049a28ef-a088-4c88-aa86-a6f445ecd361",
+    "application_date": "2026-12-03",
+    "applicant": "Sabak Karolina",
+    "project_subject": "budowa wewnętrznej i doziemnej instalacji gazowej w projektowanym budynku usługowym",
+    "decision": "W trakcie rozpatrywania",
+    "decision_date": "",
+    "link": "/wniosek/049a28ef-a088-4c88-aa86-a6f445ecd361/",
+    "ignored": false
+  },
+  {
+    "id": "a8cf1cff-27c5-4975-a202-20db6f7876ad",
+    "application_date": "2026-12-03",
+    "applicant": "Ronson Development Partner 2 Sp. z o. o. Retreat 2011 sp. k.",
+    "project_subject": "budowa myjni samoobsługowej",
+    "decision": "W trakcie rozpatrywania",
+    "decision_date": "",
+    "link": "/wniosek/a8cf1cff-27c5-4975-a202-20db6f7876ad/",
+    "ignored": false
+  },
+  {
+    "id": "de4ce2ac-889c-4a0e-93a5-623629b27d6e",
+    "application_date": "2026-12-04",
+    "applicant": "WSD SPV 10 Sp. z o.o.",
+    "project_subject": "budowa drogi publicznej 26 KUD w ramach budowy budynków mieszkalnych wielorodzinnych z garażami podziemnymi wraz z zagospodarowaniem terenu przy zbiegu ul. Bluszczańskiej i Piniowej",
+    "decision": "W trakcie rozpatrywania",
+    "decision_date": "",
+    "link": "/wniosek/de4ce2ac-889c-4a0e-93a5-623629b27d6e/",
+    "ignored": false
   }
 ]
