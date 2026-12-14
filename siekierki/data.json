@@ -738,7 +738,7 @@
                 "url": "https://wyszukiwarka.gunb.gov.pl//wniosek/aa996a35-0517-4e73-a1e9-e55847fb3186/"
             }
         ],
-        "construction_permit_date": "27.11.2027"
+        "construction_permit_date": "27.11.2026"
     },
     {
         "id": 44,
@@ -756,7 +756,13 @@
         "contract":{
             "text": "Uchwała zarządu dzielnicy",
             "url": "https://bip.warszawa.pl/web/mokotow/-/uchwala-nr-3317/2026-z-2026-08-05"
-        }
+        },
+        "construction_permit":[
+            {
+                "text": "Wniosek o PnB",
+                "url": "https://wyszukiwarka.gunb.gov.pl//wniosek/de4ce2ac-889c-4a0e-93a5-623629b27d6e/"
+            }
+        ]
     },
     
     {

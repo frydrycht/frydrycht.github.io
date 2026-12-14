@@ -1046,6 +1046,7 @@
     "investor": "Sabak Ventures Sp. z o.o.",
     "description": "budynek usługowy",
     "construction_permit": [
+      "049a28ef-a088-4c88-aa86-a6f445ecd361",
       "f6eb5d75-e744-4d6a-ba7b-b230c7190c77"
     ],
     "construction_permit_date": "",
@@ -1677,6 +1678,16 @@
     "investor": "Harvest Real Estate",
     "construction_permit": [
       "0f246d81-39d2-487b-96fe-f649caf5c736"
+    ],
+    "status": "Planowane"
+  },
+  {
+    "invest_id": "f8e7d9c6-1b3e-4f5a-9c2e-1f8e7d9c61b3",
+    "name": "",
+    "description": "myjnia samoobsługowa",
+    "investor": "Ronson",
+    "construction_permit": [
+      "a8cf1cff-27c5-4975-a202-20db6f7876ad"
     ],
     "status": "Planowane"
   }
