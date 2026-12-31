@@ -3094,7 +3094,7 @@
     "application_date": "2026-06-25",
     "applicant": "ANTAR S Sp. z o.o",
     "project_subject": "budowa zespołu trzech budynków mieszkalnych wielorodzinnych z usługami w parterze i parkingiem podziemnym",
-    "decision": "W trakcie rozpatrywania",
+    "decision": "Decyzja pozytywna",
     "decision_date": "2026-12-01",
     "link": "/wniosek/682c5659-e09f-4fc2-baaf-8136a6947483/",
     "ignored": false
@@ -3194,7 +3194,7 @@
     "application_date": "2026-11-02",
     "applicant": "Anusiak  Agata",
     "project_subject": "budowa instalacji gazowej dla budynku mieszkalnego jednorodzinnego",
-    "decision": "W trakcie rozpatrywania",
+    "decision": "Postępowanie zawieszone",
     "decision_date": "",
     "link": "/wniosek/12354b70-2431-4741-9427-c7c6ee34ae38/",
     "ignored": true
@@ -3267,6 +3267,26 @@
     "decision": "W trakcie rozpatrywania",
     "decision_date": "",
     "link": "/wniosek/fee04609-e15c-4c43-a868-20069607ed57/",
+    "ignored": false
+  },
+  {
+    "id": "7b263dc9-8d15-4fc8-b9db-9bd1cfe0add8",
+    "application_date": "2026-12-21",
+    "applicant": "SGI B Sp. z o.o.",
+    "project_subject": "rozbiórka budynku mieszkalnego jednorodzinnego, zbiornika bezodpływowego oraz ogrodzenia",
+    "decision": "W trakcie rozpatrywania",
+    "decision_date": "",
+    "link": "/wniosek/7b263dc9-8d15-4fc8-b9db-9bd1cfe0add8/",
+    "ignored": false
+  },
+  {
+    "id": "91b79872-b562-49dc-82e0-c5be5f360b81",
+    "application_date": "2026-12-21",
+    "applicant": "NeoAurec sp. z o. o.",
+    "project_subject": "budowa budynku mieszkalnego wielorodzinnego z usługami w parterze, garażem podziemnym i wolnostojącą kontenerową stacją transformatorową, wraz z zagospodarowaniem terenu",
+    "decision": "W trakcie rozpatrywania",
+    "decision_date": "",
+    "link": "/wniosek/91b79872-b562-49dc-82e0-c5be5f360b81/",
     "ignored": false
   }
 ]
