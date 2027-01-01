@@ -32,7 +32,7 @@
     ],
     "construction_permit_date": "21.01.2025",
     "gx_media_links": null,
-    "status": "Gotowe do realizacji",
+    "status": "Planowane",
     "start_date": null,
     "construction_start_date": null
   },
@@ -976,7 +976,7 @@
     ],
     "construction_permit_date": "",
     "gx_media_links": null,
-    "status": "Planowane",
+    "status": "Gotowe do realizacji",
     "start_date": null,
     "construction_start_date": null
   },
