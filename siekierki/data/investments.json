@@ -21,6 +21,7 @@
     "investor": "Gościniec Boutique Residences Sp. z o.o.",
     "description": "zespół budynków mieszkalnych jednorodzinnych w zabudowie szeregowej",
     "construction_permit": [
+      "fee04609-e15c-4c43-a868-20069607ed57",
       "7e16ddb9-0f41-47f2-aff3-27668f1c26a9",
       "30a57e5e-2f51-4b8f-bc37-7de6288ee6f1",
       "ec156395-9f90-4e40-830e-8165940b5f9a",
@@ -590,11 +591,12 @@
   {
     "invest_id": "b45fbc2a-0b1b-41eb-9d4f-35e1863f5411",
     "name": "Mokotów Miodowy",
-    "investor": "Czerniakowski Capital",
+    "investor": "Czerniakowski Capital/Neocity/Aurec",
     "description": "",
     "info": "https://inwestycje.pl/nieruchomosci/j-w-construction-chce-sprzedac-dzialke-w-warszawie-robygowi-za-17-mln-zl-netto/",
     "website": "https://czerniakowski.pl/pl/osiedle-mokotow-miodowy/",
     "construction_permit": [
+      "91b79872-b562-49dc-82e0-c5be5f360b81",
       "8b765764-1bf9-4e43-aac4-1ca3aeef89e7",
       "99d9f7f4-d446-43be-b13a-4b33ffe600e7",
       "395a8f57-4191-4551-909b-c4ac1c5b8245",
@@ -801,20 +803,6 @@
     "status": "Planowane"
   },
   {
-    "invest_id": "5327e587-fa84-44e5-8131-39169b0121d9",
-    "name": "",
-    "investor": "SGI",
-    "construction_permit": [
-      "dbf06c9a-004c-43ff-b876-5ca036c156f4",
-      "dc495dbb-789d-4fa6-b99d-3b75f90e6e91"
-    ],
-    "construction_permit_date": "",
-    "gx_media_links": null,
-    "status": "Planowane",
-    "start_date": null,
-    "construction_start_date": null
-  },
-  {
     "invest_id": "fb33a714-f5ef-4280-90d6-797fe57d4e04",
     "name": "",
     "investor": "SGI",
@@ -823,7 +811,11 @@
     "gx_media_links": null,
     "status": "Planowane",
     "start_date": null,
-    "construction_start_date": null
+    "construction_permit": [
+      "7b263dc9-8d15-4fc8-b9db-9bd1cfe0add8",
+      "dbf06c9a-004c-43ff-b876-5ca036c156f4",
+      "dc495dbb-789d-4fa6-b99d-3b75f90e6e91"
+    ]
   },
   {
     "invest_id": "ec1166bd-01fd-41d7-9af5-d29c78aa9298",
